@@ -1,0 +1,461 @@
+/* GENERAL PAGE STYLING */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f1f1f2;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* JUMIA ORANGE COLOR */
+:root {
+  --jumia-orange: #f68b1e;
+  --jumia-dark: #333333;
+  --jumia-light: #fff3e6;
+}
+
+/* HEADER */
+header {
+  background-color: white;
+  padding: 15px 5%;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* JUMIA LOGO */
+header h1 {
+  color: var(--jumia-orange);
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin-right: 20px;
+}
+
+/* SEARCH BAR */
+header input {
+  flex: 1;
+  max-width: 650px;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  outline: none;
+}
+
+header input:focus {
+  border-color: var(--jumia-orange);
+}
+
+/* SEARCH BUTTON */
+header button {
+  background-color: var(--jumia-orange);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+header button:hover {
+  background-color: #e8790b;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+  background-color: white;
+  padding: 12px 5%;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--jumia-orange);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: var(--jumia-orange);
+}
+
+/* MAIN CONTENT */
+main {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* HOME SECTION */
+#home {
+  background-color: white;
+  padding: 35px;
+  margin-bottom: 25px;
+  border-radius: 5px;
+  border-top: 5px solid var(--jumia-orange);
+}
+
+/* JUMIA LOGO INSIDE HOME SECTION */
+#home::before {
+  content: "JUMIA";
+  display: inline-block;
+  color: var(--jumia-orange);
+  font-size: 38px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  margin-bottom: 10px;
+}
+
+#home h2 {
+  color: var(--jumia-dark);
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+/* TRUST / DELIVERY SECTION */
+.trust {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: var(--jumia-light);
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 25px;
+}
+
+.trust div {
+  flex: 1;
+  background-color: white;
+  padding: 18px;
+  border-radius: 5px;
+  border-left: 4px solid var(--jumia-orange);
+}
+
+.trust h3 {
+  color: var(--jumia-orange);
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.trust p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* CATEGORIES SECTION */
+#categories {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 5px;
+}
+
+#categories h2,
+#shop h2,
+#about h2,
+#contact h2 {
+  font-size: 25px;
+  color: #333;
+  border-left: 5px solid var(--jumia-orange);
+  padding-left: 12px;
+  margin-bottom: 25px;
+}
+
+/* CATEGORY IMAGES */
+#categories figure {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+#categories figure div {
+  text-align: center;
+  background-color: #fafafa;
+  padding: 15px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+#categories figure div:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transform: translateY(-5px);
+}
+
+#categories img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 10px;
+}
+
+#categories figcaption {
+  font-weight: bold;
+  color: #333;
+  font-size: 16px;
+}
+
+/* SHOP SECTION */
+#shop {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 5px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* SHOP HEADING */
+#shop h2 {
+  grid-column: 1 / -1;
+}
+
+/* PRODUCT CARDS */
+.product-card,
+.Product-card {
+  background-color: white;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.product-card:hover,
+.Product-card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+  transform: translateY(-5px);
+  border-color: var(--jumia-orange);
+}
+
+/* PRODUCT IMAGES */
+.product-card img,
+.Product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* PRODUCT NAME */
+.product-card h3,
+.Product-card h3 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+/* PRODUCT PRICE */
+.product-card p,
+.Product-card p {
+  color: var(--jumia-orange);
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* PURCHASE BUTTON */
+.product-card button,
+.Product-card button {
+  background-color: var(--jumia-orange);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  width: 100%;
+  border-radius: 4px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.product-card button:hover,
+.Product-card button:hover {
+  background-color: #e8790b;
+}
+
+/* ABOUT SECTION */
+#about {
+  background-color: white;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 5px;
+}
+
+#about p {
+  font-size: 16px;
+  color: #666;
+}
+
+/* FOOTER AND CONTACT */
+footer {
+  background-color: #282828;
+  color: white;
+  padding: 40px 5%;
+  margin-top: 30px;
+}
+
+#contact {
+  max-width: 800px;
+  margin: auto;
+}
+
+#contact h2 {
+  color: white;
+  border-left-color: var(--jumia-orange);
+}
+
+#contact p {
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+#contact label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+#contact input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: none;
+  border-radius: 4px;
+  outline: none;
+}
+
+#contact input:focus {
+  border: 2px solid var(--jumia-orange);
+}
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 900px) {
+  #shop {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #categories figure {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navbar ul {
+    gap: 20px;
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+  header {
+    flex-wrap: wrap;
+    padding: 12px 4%;
+  }
+
+  header h1 {
+    font-size: 27px;
+    margin-right: 0;
+  }
+
+  header input {
+    width: 100%;
+    flex-basis: 65%;
+  }
+
+  header button {
+    flex: 1;
+    padding: 12px;
+  }
+
+  .navbar {
+    padding: 12px;
+    overflow-x: auto;
+  }
+
+  .navbar ul {
+    gap: 20px;
+    width: max-content;
+  }
+
+  main {
+    width: 96%;
+  }
+
+  #home {
+    padding: 20px;
+  }
+
+  #home::before {
+    font-size: 32px;
+  }
+
+  .trust {
+    flex-direction: column;
+  }
+
+  #categories {
+    padding: 15px;
+  }
+
+  #categories figure {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  #categories img {
+    height: 130px;
+  }
+
+  #shop {
+    padding: 15px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .product-card,
+  .Product-card {
+    padding: 10px;
+  }
+
+  .product-card img,
+  .Product-card img {
+    height: 130px;
+  }
+
+  .product-card h3,
+  .Product-card h3 {
+    font-size: 14px;
+  }
+
+  .product-card p,
+  .Product-card p {
+    font-size: 17px;
+  }
+
+  .product-card button,
+  .Product-card button {
+    padding: 8px;
+    font-size: 12px;
+  }
+}
